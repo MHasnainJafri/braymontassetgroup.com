@@ -32,7 +32,7 @@ const ImpressumPage = () => {
           custom={0.2}
           className="text-2xl font-semibold text-center text-invest-black mb-10"
         >
-          Braymont Asset Group
+          Braymont Asset Group Limited
         </motion.h2>
 
         {/* Grid Section */}
@@ -56,16 +56,15 @@ const ImpressumPage = () => {
               <div className="flex items-center gap-3 mb-4">
                 <Building2 className="text-invest-black w-6 h-6 group-hover:text-black transition-colors" />
                 <h3 className="text-xl font-bold text-invest-black uppercase group-hover:text-black transition-colors">
-                  Commercial Register Information
+                  Commercial Registery Information
                 </h3>
               </div>
               <ul className="text-gray-800 space-y-2 text-md leading-relaxed group-hover:text-black transition-colors">
-                <li>Entry in the commercial register: 19.12.2012</li>
-                <li>Legal form: Company limited by shares (AG)</li>
-                <li>Legal headquarters: Zug</li>
-                <li>Commercial Registry Office: ZG</li>
-                <li>Commercial register number: CH-170.3.037.501-7</li>
-                <li>VAT number: CHE-375.236.593</li>
+                <li><strong>Company Name:</strong> Braymont Asset Group Limited</li>
+                <li><strong>Company Number:</strong> 16833066</li>
+                <li><strong>VAT Number:</strong> GB724518304</li>
+                <li><strong>Registered Address:</strong></li>
+                <li>Office 55RB<br/>182-184 High Street North<br/>Area 1/1, East Ham<br/>United Kingdom, E6 2JA</li>
               </ul>
             </div>
           </motion.div>
